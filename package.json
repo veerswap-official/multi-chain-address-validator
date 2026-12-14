@@ -1,0 +1,36 @@
+{
+  "name": "@veerswap/multi-chain-address-validator",
+  "version": "1.0.0",
+  "description": "Browser-local TypeScript cryptographic checksum validator for 19 blockchain address families (70+ chains) and XRP Destination Tags.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "license": "MIT",
+  "homepage": "https://veerswap.com/tools/address-checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/veerswap-official/multi-chain-address-validator.git"
+  },
+  "keywords": [
+    "crypto",
+    "wallet",
+    "address-validator",
+    "bech32",
+    "base58check",
+    "cashaddr",
+    "web3",
+    "blockchain",
+    "veerswap"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.0.0",
+    "@scure/base": "^1.2.4",
+    "ripple-address-codec": "^4.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}
